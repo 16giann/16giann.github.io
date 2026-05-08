@@ -2,7 +2,7 @@
 body {
   margin: 0; /* Quita los márgenes blancos que el navegador pone por defecto */
   height: 100vh; /* Le dice al body que ocupe el 100% del alto de la ventana (Viewport Height) */
-  background-image: url('https://preview.redd.it/just-a-reminder-of-one-of-the-most-beautiful-cutscenes-ive-v0-fxx4qlrtzqk51.jpg?width=1080&crop=smart&auto=webp&s=b39f0d789930f5f889404c50a92e8b921d497231'); /* Cambia esto por el nombre exacto de tu imagen */
+  background-image: url('ff7.jpg'); /* Cambia esto por el nombre exacto de tu imagen */
   background-size: cover; /* Escala la imagen para cubrir toda la pantalla */
   background-position: center; /* Mantiene la imagen centrada */
   background-color: #111; /* Color de fondo por si la imagen tarda en cargar */
