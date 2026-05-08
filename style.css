@@ -1,0 +1,42 @@
+/* En tu style.css */
+body {
+  margin: 0; /* Quita los márgenes blancos que el navegador pone por defecto */
+  height: 100vh; /* Le dice al body que ocupe el 100% del alto de la ventana (Viewport Height) */
+  background-image: url('https://preview.redd.it/just-a-reminder-of-one-of-the-most-beautiful-cutscenes-ive-v0-fxx4qlrtzqk51.jpg?width=1080&crop=smart&auto=webp&s=b39f0d789930f5f889404c50a92e8b921d497231'); /* Cambia esto por el nombre exacto de tu imagen */
+  background-size: cover; /* Escala la imagen para cubrir toda la pantalla */
+  background-position: center; /* Mantiene la imagen centrada */
+  background-color: #111; /* Color de fondo por si la imagen tarda en cargar */
+  font-family: 'Arial', sans-serif; /* Tipografía básica por ahora */
+}
+
+.menu-ff7 {
+  position: absolute; /* Saca al menú del flujo normal y nos deja moverlo libremente */
+  bottom: 10%; /* Lo separa un 10% desde el borde inferior */
+  left: 5%; /* Lo separa un 5% desde el borde izquierdo */
+  width: 300px; /* Un ancho fijo para que el degradado no se estire por toda la pantalla */
+}
+
+.menu-ff7 ul {
+  list-style: none; /* Quita los puntos por defecto de las listas */
+  padding: 0;
+  margin: 0;
+}
+
+.menu-ff7 a {
+  display: block; /* Hace que toda el área sea "clickeable", no solo el texto */
+  padding: 15px 20px;
+  color: white; /* Texto blanco para contrastar con el fondo oscuro */
+  text-decoration: none; /* Quita el subrayado azul de los enlaces */
+  font-size: 22px;
+  transition: all 0.2s ease-in-out; /* Hace que cualquier cambio visual sea suave y no brusco */
+}
+
+/* El efecto al pasar el mouse */
+.menu-ff7 a:hover {
+  /* Crea un degradado desde un azul característico hasta transparente a la derecha */
+  background: linear-gradient(to right, rgba(0, 102, 204, 0.85), transparent);
+  /* Agrega la línea brillante blanca/celeste a la izquierda */
+  border-left: 4px solid #b3d9ff;
+  /* Empuja el texto levemente a la derecha para dar un efecto de selección táctil */
+  padding-left: 26px; 
+}
